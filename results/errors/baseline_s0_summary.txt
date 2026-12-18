@@ -1,0 +1,20 @@
+run baseline_s0, conf >= 0.321: 175 correct boxes of 379 ground-truth boxes, 236 errors
+by type: missed=204, false_box=31, wrong_class=1
+by main cause: crowded=58, light=55, other=55, occlusion=44, small=24
+type x main cause:
+   missed       crowded=51, light=45, occlusion=44, other=40, small=24
+   false_box    other=15, light=9, crowded=7
+   wrong_class  light=1
+false boxes: 17 overlap a real box of the same class but IoU < 0.5 (poor localization / duplicate), 14 are on background or on an unlabeled object (truck, van, bus interior)
+missed boxes per class: car=188, bus=16
+false boxes per class: car=23, bus=8
+negative photos with at least one false box: 0 of 10 (0 false boxes)
+recall where night=yes: 0.33 (162 boxes, 108 missed)
+recall where night=no: 0.56 (217 boxes, 96 missed)
+recall where through_window=yes: 0.17 (52 boxes, 43 missed)
+recall where through_window=no: 0.51 (327 boxes, 161 missed)
+recall where crowded=yes: 0.26 (125 boxes, 92 missed)
+recall where crowded=no: 0.56 (254 boxes, 112 missed)
+recall where small_objects=yes: 0.27 (84 boxes, 61 missed)
+recall where small_objects=no: 0.52 (295 boxes, 143 missed)
+missed boxes that are small (<32x32 px): 24

@@ -1,0 +1,20 @@
+run strongaug_s0, conf >= 0.393: 219 correct boxes of 379 ground-truth boxes, 203 errors
+by type: missed=160, false_box=43
+by main cause: crowded=51, other=51, light=48, occlusion=31, small=21, negative=1
+type x main cause:
+   missed       crowded=43, other=34, occlusion=31, light=31, small=21
+   false_box    light=17, other=17, crowded=8, negative=1
+   wrong_class  
+false boxes: 20 overlap a real box of the same class but IoU < 0.5 (poor localization / duplicate), 23 are on background or on an unlabeled object (truck, van, bus interior)
+missed boxes per class: car=146, bus=14
+false boxes per class: car=36, bus=7
+negative photos with at least one false box: 1 of 10 (1 false boxes)
+recall where night=yes: 0.49 (162 boxes, 82 missed)
+recall where night=no: 0.64 (217 boxes, 78 missed)
+recall where through_window=yes: 0.40 (52 boxes, 31 missed)
+recall where through_window=no: 0.61 (327 boxes, 129 missed)
+recall where crowded=yes: 0.39 (125 boxes, 76 missed)
+recall where crowded=no: 0.67 (254 boxes, 84 missed)
+recall where small_objects=yes: 0.43 (84 boxes, 48 missed)
+recall where small_objects=no: 0.62 (295 boxes, 112 missed)
+missed boxes that are small (<32x32 px): 21

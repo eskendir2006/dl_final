@@ -1,3 +1,6 @@
+"""Apply EXIF rotation to the pixels and save without EXIF (removes GPS). Run from the repo root.
+The file names in data/test are the ones Label Studio gave the photos on export.
+"""
 from pathlib import Path
 from PIL import Image, ImageOps
 

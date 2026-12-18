@@ -1,0 +1,10 @@
+run,setup,seed,epochs,imgsz,change,status,val_mAP50_last_epoch,conf_threshold,test_mAP50,test_AP50_bus,test_AP50_car,test_precision,test_recall,notes
+baseline_s0 (attempt 1),baseline,0,20,640,default Ultralytics settings,failed,,,,,,,,"stopped before finishing, no best.pt saved; re-run as baseline_s0-2"
+baseline_s0 (attempt 2),baseline,0,20,640,default Ultralytics settings,failed,,,,,,,,"stopped before finishing, no best.pt saved; re-run as baseline_s0-2"
+baseline_s0,baseline,0,20,640,default Ultralytics settings,ok,0.82534,0.321,0.4423,0.228,0.656,0.845,0.462,
+baseline_s1,baseline,1,20,640,default Ultralytics settings,ok,0.83259,0.651,0.4977,0.287,0.708,0.932,0.325,
+baseline_s2,baseline,2,20,640,default Ultralytics settings,ok,0.83873,0.318,0.5058,0.315,0.696,0.752,0.607,
+strongaug_s0,strongaug,0,20,640,hsv_v=0.7 scale=0.8 degrees=5 mixup=0.2,ok,0.84667,0.393,0.5844,0.42,0.749,0.836,0.578,
+strongaug_s1,strongaug,1,20,640,hsv_v=0.7 scale=0.8 degrees=5 mixup=0.2,ok,0.81021,0.459,0.5634,0.393,0.734,0.889,0.488,
+strongaug_s2,strongaug,2,20,640,hsv_v=0.7 scale=0.8 degrees=5 mixup=0.2,ok,0.79914,0.469,0.5125,0.291,0.734,0.879,0.48,
+pretrained,pretrained,,0,640,"COCO-pretrained yolo11n, no fine-tuning",ok,,0.26,0.5989,0.465,0.733,0.773,0.628,

@@ -1,0 +1,5 @@
+dHash 64-bit, flag if Hamming distance <= 10
+test (82) vs val (23): min distance 17, 0 pairs <= 10
+test (82) vs train (2000): min distance 12, 0 pairs <= 10
+val (23) vs train (2000): min distance 14, 0 pairs <= 10
+within test: 0 near-identical pairs (same split, so no leakage)

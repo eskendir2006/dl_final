@@ -1,0 +1,10 @@
+{
+  "_note": "Confidence thresholds chosen on the validation set (max mean F1 over classes), printed by the notebook cell 'thresholds'. Rounded to 3 decimals.",
+  "baseline_s0": 0.321,
+  "baseline_s1": 0.651,
+  "baseline_s2": 0.318,
+  "strongaug_s0": 0.393,
+  "strongaug_s1": 0.459,
+  "strongaug_s2": 0.469,
+  "pretrained": 0.26
+}

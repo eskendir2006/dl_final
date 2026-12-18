@@ -1,0 +1,6 @@
+path: /kaggle/input/datasets/eskendirusibaliev/data-final/data
+train: train_coco/images/train
+val: val/images
+names:
+  0: bus
+  1: car

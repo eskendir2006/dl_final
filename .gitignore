@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# COCO training images are re-downloaded with scripts/downloadtrain.py
+data/train_coco/
+# Ultralytics outputs and downloaded base weights
+/runs/
+/yolo11n.pt
+.ipynb_checkpoints/
